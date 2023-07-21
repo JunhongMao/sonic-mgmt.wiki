@@ -4,4 +4,4 @@
  - [Scope](#scope)
  - [Test Setup](#setup)
  - [Test Cases](#test-cases)
-     - [ethmgr::show-port-status](#port-status)
+ - [ethmgr::show-port-status](#port-status)
